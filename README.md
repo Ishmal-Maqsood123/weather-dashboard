@@ -4,7 +4,7 @@ A responsive weather dashboard built with **HTML, CSS, and JavaScript** that pro
 
 ## 🚀 Live Demo
 
-🔗 [View Live Demo](#)
+🔗 [View Live Demo](https://ishmal-maqsood123.github.io/weather-dashboard/)
 
 ## ✨ Features
 
