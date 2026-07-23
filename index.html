@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                🌦️ Weather<span>Dash</span>
+            </a>
+
+            <button class="theme-btn" id="themeBtn">
+                🌙
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <input 
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search for a city..."
+                >
+
+                <button id="searchBtn">
+                    🔍 Search
+                </button>
+
+            </div>
+
+            <button class="location-btn" id="locationBtn">
+                📍 Use My Location
+            </button>
+
+        </section>
+
+
+        <!-- Loading Message -->
+        <div class="loading" id="loading">
+            <p>Loading weather data...</p>
+        </div>
+
+
+        <!-- Error Message -->
+        <div class="error-message" id="errorMessage">
+            <p>❌ City not found. Please try another city.</p>
+        </div>
+
+
+        <!-- Weather Dashboard -->
+        <section class="weather-dashboard" id="weatherDashboard">
+
+            <!-- Current Weather -->
+            <div class="current-weather">
+
+                <div class="location-info">
+                    <h1 id="cityName">Faisalabad</h1>
+                    <p id="date">Monday, July 22, 2026</p>
+                </div>
+
+                <div class="weather-main">
+
+                    <div class="weather-icon" id="weatherIcon">
+                        ☀️
+                    </div>
+
+                    <div class="temperature">
+                        <h2>
+                            <span id="temperature">32</span>°C
+                        </h2>
+
+                        <p id="weatherCondition">
+                            Clear Sky
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span class="detail-icon">🌡️</span>
+                    <div>
+                        <p>Feels Like</p>
+                        <h3 id="feelsLike">34°C</h3>
+                    </div>
+                </div>
+
+
+                <div class="detail-card">
+                    <span class="detail-icon">💧</span>
+                    <div>
+                        <p>Humidity</p>
+                        <h3 id="humidity">65%</h3>
+                    </div>
+                </div>
+
+
+                <div class="detail-card">
+                    <span class="detail-icon">💨</span>
+                    <div>
+                        <p>Wind Speed</p>
+                        <h3 id="windSpeed">12 km/h</h3>
+                    </div>
+                </div>
+
+
+                <div class="detail-card">
+                    <span class="detail-icon">🌧️</span>
+                    <div>
+                        <p>Chance of Rain</p>
+                        <h3 id="rainChance">20%</h3>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Sunrise & Sunset -->
+            <div class="sun-info">
+
+                <div class="sun-card">
+                    <span>🌅</span>
+                    <div>
+                        <p>Sunrise</p>
+                        <h3 id="sunrise">05:20 AM</h3>
+                    </div>
+                </div>
+
+
+                <div class="sun-card">
+                    <span>🌇</span>
+                    <div>
+                        <p>Sunset</p>
+                        <h3 id="sunset">07:10 PM</h3>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- 5-Day Forecast -->
+            <section class="forecast-section">
+
+                <h2>5-Day Forecast</h2>
+
+                <div class="forecast-container">
+
+                    <div class="forecast-card">
+
+                        <p>Today</p>
+
+                        <span class="forecast-icon">☀️</span>
+
+                        <h3>32°C</h3>
+
+                        <p>Clear Sky</p>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <p>Tuesday</p>
+
+                        <span class="forecast-icon">🌤️</span>
+
+                        <h3>31°C</h3>
+
+                        <p>Partly Cloudy</p>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <p>Wednesday</p>
+
+                        <span class="forecast-icon">☁️</span>
+
+                        <h3>29°C</h3>
+
+                        <p>Cloudy</p>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <p>Thursday</p>
+
+                        <span class="forecast-icon">🌧️</span>
+
+                        <h3>27°C</h3>
+
+                        <p>Light Rain</p>
+
+                    </div>
+
+
+                    <div class="forecast-card">
+
+                        <p>Friday</p>
+
+                        <span class="forecast-icon">☀️</span>
+
+                        <h3>33°C</h3>
+
+                        <p>Sunny</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Recent Searches -->
+            <section class="recent-section">
+
+                <h2>Recent Searches</h2>
+
+                <div class="recent-searches" id="recentSearches">
+
+                    <button>Faisalabad</button>
+                    <button>Lahore</button>
+                    <button>Islamabad</button>
+                    <button>Karachi</button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 WeatherDash. Built with HTML, CSS & JavaScript.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
